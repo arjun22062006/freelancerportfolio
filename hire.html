@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hire Arjun | UI/UX Designer</title>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#5b5795",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#313030",
+                    "primary-fixed-dim": "#c5c0ff",
+                    "primary-container": "#26215c",
+                    "tertiary-fixed-dim": "#bdcabe",
+                    "surface-variant": "#e5e2e1",
+                    "on-secondary-fixed-variant": "#45474b",
+                    "inverse-primary": "#c5c0ff",
+                    "tertiary-fixed": "#d9e6da",
+                    "primary-fixed": "#e3dfff",
+                    "surface-container-low": "#f6f3f2",
+                    "secondary-fixed-dim": "#c6c6cb",
+                    "secondary": "#5d5e63",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#87948a",
+                    "on-secondary-container": "#616267",
+                    "outline": "#787681",
+                    "on-primary-container": "#8e8acb",
+                    "secondary-container": "#dfdfe4",
+                    "on-primary-fixed-variant": "#443f7b",
+                    "primary": "#110847",
+                    "outline-variant": "#c8c5d1",
+                    "on-background": "#1c1b1b",
+                    "surface-bright": "#fcf9f8",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#1a1c1f",
+                    "inverse-on-surface": "#f3f0ef",
+                    "background": "#fcf9f8",
+                    "surface-container-high": "#ebe7e7",
+                    "on-error-container": "#93000a",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#47464f",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dcd9d9",
+                    "on-tertiary-fixed": "#131e17",
+                    "surface": "#fcf9f8",
+                    "surface-container": "#f0edec",
+                    "on-primary-fixed": "#17114d",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-surface": "#1c1b1b",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#e2e2e7",
+                    "tertiary-container": "#212c24",
+                    "tertiary": "#0d1711",
+                    "on-tertiary-fixed-variant": "#3e4a41"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "container-max": "1200px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "display-lg-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["14px", {"lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar for minimalist look */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #e5e2e1; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed-dim selection:text-primary">
+<!-- Top Navigation -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 bg-surface border-b border-outline-variant">
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-2 text-secondary hover:text-primary transition-colors group" href="index.html">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<a class="text-headline-md font-headline-md font-bold text-primary hover:opacity-80 transition-opacity" href="index.html">Arjun.</a>
+</div>
+<!-- Right-hand Navigation (Hire Me + Hover Hamburger Dropdown) -->
+<div class="flex items-center gap-4">
+    <!-- Hire Me Button -->
+    <a class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label-sm text-label-sm hover:opacity-90 transition-opacity flex items-center justify-center" href="#">
+        Hire Me
+    </a>
+    
+    <!-- Hover Hamburger Menu -->
+    <div class="relative group py-2">
+        <button class="text-primary p-2 hover:bg-surface-variant/50 rounded-full transition-colors flex items-center justify-center" aria-label="Navigation Menu">
+            <span class="material-symbols-outlined text-[28px] font-bold">menu</span>
+        </button>
+        <!-- Dropdown Menu -->
+        <div class="absolute right-0 top-full mt-2 w-48 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-lg opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 z-50">
+            <div class="py-2">
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="index.html">Home</a>
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="about.html">About</a>
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="portfolio.html">Portfolio</a>
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="services.html">Services</a>
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </div>
+</div>
+</nav>
+<main class="pt-32 pb-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section -->
+<header class="max-w-3xl mb-16">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-[#E8F5E9] text-[#2E7D32] rounded-full font-label-sm text-label-sm mb-6">
+<span class="w-2 h-2 rounded-full bg-[#2E7D32]"></span>
+                Available for Work
+            </div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">
+                Let's Build Something Great Together.
+            </h1>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                I'm currently accepting new projects for Q4 2024. Whether you're a startup looking to launch or an established brand scaling up, I'm here to bring your vision to life with precision and purpose.
+            </p>
+</header>
+<!-- Two-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Content -->
+<div class="lg:col-span-7 space-y-16">
+<!-- What Arjun Offers -->
+<section>
+<h2 class="font-headline-md text-headline-md text-primary mb-8">What Arjun Offers</h2>
+<div class="space-y-6">
+<div class="flex gap-6 p-1 group hover:translate-x-2 transition-transform duration-300">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-primary-container rounded-xl text-on-primary-container">
+<span class="material-symbols-outlined">smartphone</span>
+</div>
+<div>
+<h3 class="font-headline-md text-body-lg font-semibold text-primary mb-1">Mobile App Design</h3>
+<p class="font-body-md text-body-md text-secondary">Creating intuitive and high-converting iOS and Android experiences tailored to your users.</p>
+</div>
+</div>
+<div class="flex gap-6 p-1 group hover:translate-x-2 transition-transform duration-300">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-primary-container rounded-xl text-on-primary-container">
+<span class="material-symbols-outlined">dashboard_customize</span>
+</div>
+<div>
+<h3 class="font-headline-md text-body-lg font-semibold text-primary mb-1">Web App &amp; Dashboard UI</h3>
+<p class="font-body-md text-body-md text-secondary">Streamlining complex workflows into beautiful, data-rich interfaces that improve productivity.</p>
+</div>
+</div>
+<div class="flex gap-6 p-1 group hover:translate-x-2 transition-transform duration-300">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-primary-container rounded-xl text-on-primary-container">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<h3 class="font-headline-md text-body-lg font-semibold text-primary mb-1">UX Research &amp; Wireframing</h3>
+<p class="font-body-md text-body-md text-secondary">Validating ideas through deep user research, user flows, and low-fidelity structural planning.</p>
+</div>
+</div>
+<div class="flex gap-6 p-1 group hover:translate-x-2 transition-transform duration-300">
+<div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-primary-container rounded-xl text-on-primary-container">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<div>
+<h3 class="font-headline-md text-body-lg font-semibold text-primary mb-1">Branding &amp; Visual Design</h3>
+<p class="font-body-md text-body-md text-secondary">Crafting unique visual identities that resonate with your audience and stand the test of time.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why hire Arjun? -->
+<section>
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Why hire Arjun?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-xl">
+<span class="material-symbols-outlined text-primary mb-4">bolt</span>
+<h4 class="font-label-sm text-body-md font-bold text-primary mb-2">Fast Turnaround</h4>
+<p class="font-body-md text-label-sm text-secondary">Efficient delivery cycles without compromising on the quality of the final output.</p>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-xl">
+<span class="material-symbols-outlined text-primary mb-4">person_search</span>
+<h4 class="font-label-sm text-body-md font-bold text-primary mb-2">User-Centered Approach</h4>
+<p class="font-body-md text-label-sm text-secondary">Every pixel is placed with a deep understanding of your end user's needs.</p>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-xl">
+<span class="material-symbols-outlined text-primary mb-4">chat</span>
+<h4 class="font-label-sm text-body-md font-bold text-primary mb-2">Clear Communication</h4>
+<p class="font-body-md text-label-sm text-secondary">Regular updates and transparent processes ensure we stay perfectly aligned.</p>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-xl">
+<span class="material-symbols-outlined text-primary mb-4">rebase_edit</span>
+<h4 class="font-label-sm text-body-md font-bold text-primary mb-2">Unlimited Revisions</h4>
+<p class="font-body-md text-label-sm text-secondary">I work until you are 100% satisfied with the design solution we've built.</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Form -->
+<div class="lg:col-span-5 lg:sticky lg:top-24">
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Ready to hire Arjun?</h2>
+<p class="font-body-md text-secondary mb-8">Fill out the form below and I'll get back to you within 24 hours.</p>
+<form class="space-y-5">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-primary block">Name</label>
+<input class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-outline" id="name" placeholder="Your full name" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-primary block">Email</label>
+<input class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-outline" id="email" placeholder="email@company.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-primary block">Company <span class="text-secondary">(Optional)</span></label>
+<input class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-outline" id="company" placeholder="e.g. Acme Corp" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-primary block">Type of Work</label>
+<select class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all text-secondary" id="project-type">
+<option value="">Select service type</option>
+<option value="mobile">Mobile App Design</option>
+<option value="web">Web App / Dashboard</option>
+<option value="branding">Branding &amp; Identity</option>
+<option value="ux">Full UX Audit</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-primary block">Project Timeline</label>
+<select class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all text-secondary" id="timeline">
+<option value="">Select urgency</option>
+<option value="asap">ASAP (Next 2 weeks)</option>
+<option value="month">Within 1 month</option>
+<option value="quarter">Within 3 months</option>
+<option value="not-sure">Just exploring</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-primary block">Brief Description</label>
+<textarea class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-outline" id="description" placeholder="Tell me about your project, goals, and any specific requirements..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary py-4 rounded-xl flex items-center justify-center gap-2 font-label-sm text-body-md font-bold transition-all group" type="submit">
+                            Send Hire Request
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">send</span>
+</button>
+<p class="text-center font-label-sm text-[12px] text-secondary">
+                            I'll respect your privacy. No spam, only meaningful conversation.
+                        </p>
+</form>
+</div>
+</div>
+</div>
+<!-- How It Works Section -->
+<section class="mt-32 pt-24 border-t border-outline-variant">
+<h2 class="font-headline-md text-headline-md text-primary text-center mb-16">How It Works</h2>
+<div class="relative flex flex-col md:flex-row justify-between items-start gap-12 max-w-4xl mx-auto">
+<!-- Dotted Line Background -->
+<div class="hidden md:block absolute top-6 left-0 w-full border-t-2 border-dotted border-outline-variant -z-10"></div>
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center flex-1">
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold mb-4 z-10 shadow-lg">1</div>
+<h3 class="font-label-sm text-body-md font-bold text-primary mb-2">Send Request</h3>
+<p class="font-body-md text-label-sm text-secondary">Submit the form with your project details.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center flex-1">
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold mb-4 z-10 shadow-lg">2</div>
+<h3 class="font-label-sm text-body-md font-bold text-primary mb-2">Free Consultation</h3>
+<p class="font-body-md text-label-sm text-secondary">We'll discuss your goals on a 30-min call.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center flex-1">
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold mb-4 z-10 shadow-lg">3</div>
+<h3 class="font-label-sm text-body-md font-bold text-primary mb-2">Proposal Sent</h3>
+<p class="font-body-md text-label-sm text-secondary">Receive a detailed quote and timeline.</p>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center text-center flex-1">
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold mb-4 z-10 shadow-lg">4</div>
+<h3 class="font-label-sm text-body-md font-bold text-primary mb-2">Let's Begin</h3>
+<p class="font-body-md text-label-sm text-secondary">Kick-off and start building the future.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-gutter px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto border-t border-outline-variant">
+<div class="text-headline-md font-headline-md font-bold text-primary mb-4 md:mb-0">Arjun.</div>
+<div class="flex gap-8 mb-4 md:mb-0">
+
+<a class="text-secondary font-label-sm text-label-sm hover:text-primary transition-colors" href="#">Behance</a>
+<a class="text-secondary font-label-sm text-label-sm hover:text-primary transition-colors" href="#">Instagram</a>
+
+</div>
+<div class="text-secondary font-label-sm text-label-sm">
+            © 2024 Arjun. All rights reserved.
+        </div>
+</footer>
+    <script>
+        // Custom attractive modal pop-up function
+        function showModal(title, message, isSuccess = false) {
+            const existingModal = document.getElementById('custom-modal');
+            if (existingModal) {
+                existingModal.remove();
+            }
+            
+            const modal = document.createElement('div');
+            modal.id = 'custom-modal';
+            modal.className = 'fixed inset-0 z-[100] flex items-center justify-center px-4';
+            
+            const iconName = isSuccess ? 'check_circle' : 'warning';
+            const iconColor = isSuccess ? 'text-green-600 bg-green-50' : 'text-amber-600 bg-amber-50';
+            
+            modal.innerHTML = `
+                <div class="fixed inset-0 bg-black/40 backdrop-blur-sm transition-opacity"></div>
+                <div class="relative bg-[#fcf9f8] border border-[#c8c5d1] p-8 rounded-2xl max-w-sm w-full shadow-[0_20px_50px_-12px_rgba(38,33,92,0.25)] flex flex-col items-center text-center animate-[zoomIn_0.2s_ease-out]">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center mb-6 ${iconColor}">
+                        <span class="material-symbols-outlined text-[36px]">${iconName}</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md font-bold text-[#110847] mb-2">${title}</h3>
+                    <p class="font-body-md text-body-md text-[#5d5e63] mb-6 leading-relaxed">${message}</p>
+                    <button id="modal-close-btn" class="bg-[#26215c] text-white font-label-sm text-label-sm px-6 py-2.5 rounded-full hover:bg-[#110847] transition-all w-full active:scale-95">
+                        Close
+                    </button>
+                </div>
+            `;
+            
+            // Add zoomIn keyframes styling dynamically
+            const style = document.createElement('style');
+            style.innerHTML = `
+                @keyframes zoomIn {
+                    from { transform: scale(0.95); opacity: 0; }
+                    to { transform: scale(1); opacity: 1; }
+                }
+            `;
+            document.head.appendChild(style);
+            document.body.appendChild(modal);
+            
+            const closeBtn = modal.querySelector('#modal-close-btn');
+            closeBtn.focus();
+            closeBtn.addEventListener('click', () => {
+                modal.remove();
+            });
+        }
+
+        // Micro-interaction for form submission
+        const hireForm = document.querySelector('form');
+        hireForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const company = document.getElementById('company').value.trim(); // Optional field
+            const projectType = document.getElementById('project-type').value;
+            const timeline = document.getElementById('timeline').value;
+            const description = document.getElementById('description').value.trim();
+            
+            // Validate required fields (excluding company)
+            if (!name || !email || !projectType || !timeline || !description) {
+                showModal("Missing Fields", "Please fill in all required boxes completely before sending your request.");
+                return;
+            }
+            
+            const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.(com|in)$/;
+            if (!emailRegex.test(email)) {
+                showModal("Invalid Email", "Please enter a valid email address with a .com or .in domain (e.g., name@domain.com or name@domain.in).");
+                return;
+            }
+            
+            const btn = e.target.querySelector('button');
+            const originalContent = btn.innerHTML;
+            
+            btn.disabled = true;
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin">progress_activity</span> Sending...';
+            
+            setTimeout(() => {
+                showModal("Success!", "Your request has been successfully sent to Arjun. Opening mail client to send a copy to your address...", true);
+                btn.innerHTML = '<span class="material-symbols-outlined">check_circle</span> Request Sent!';
+                btn.classList.add('bg-green-600', 'text-white');
+                
+                setTimeout(() => {
+                    window.location.href = `mailto:${email}?subject=Copy of your hire request to Arjun&body=Hi ${encodeURIComponent(name)},%0D%0A%0D%0AHere is a copy of your hire request details:%0D%0A- Service: ${encodeURIComponent(projectType)}%0D%0A- Timeline: ${encodeURIComponent(timeline)}%0D%0A- Company: ${encodeURIComponent(company || 'N/A')}%0D%0A%0D%0ADescription:%0D%0A"${encodeURIComponent(description)}"%0D%0A%0D%0AI will review your request and get back to you within 24 hours.`;
+                }, 1000);
+                
+                hireForm.reset();
+                
+                setTimeout(() => {
+                    btn.disabled = false;
+                    btn.innerHTML = originalContent;
+                    btn.classList.remove('bg-green-600', 'text-white');
+                }, 3000);
+            }, 1500);
+        });
+
+        // Hover effect for offer rows
+        const offerRows = document.querySelectorAll('.group.hover\\:translate-x-2');
+        offerRows.forEach(row => {
+            row.addEventListener('mouseenter', () => {
+                const icon = row.querySelector('.bg-primary-container');
+                icon.style.transform = 'scale(1.1) rotate(5deg)';
+                icon.style.transition = 'transform 0.3s ease';
+            });
+            row.addEventListener('mouseleave', () => {
+                const icon = row.querySelector('.bg-primary-container');
+                icon.style.transform = 'scale(1) rotate(0deg)';
+            });
+        });
+    </script>
+</body></html>

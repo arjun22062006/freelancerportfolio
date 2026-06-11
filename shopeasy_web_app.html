@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ShopEasy Web App - Arjun. Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dcd9d9",
+                        "secondary-container": "#dfdfe4",
+                        "surface-tint": "#5b5795",
+                        "primary-fixed-dim": "#c5c0ff",
+                        "on-primary-fixed": "#17114d",
+                        "outline": "#787681",
+                        "on-primary-fixed-variant": "#443f7b",
+                        "surface-container-low": "#f6f3f2",
+                        "on-tertiary-fixed": "#131e17",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#bdcabe",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary-fixed-variant": "#45474b",
+                        "background": "#fcf9f8",
+                        "on-tertiary-fixed-variant": "#3e4a41",
+                        "on-surface-variant": "#47464f",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#212c24",
+                        "secondary-fixed": "#e2e2e7",
+                        "primary-container": "#26215c",
+                        "primary": "#110847",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "on-tertiary-container": "#87948a",
+                        "on-primary-container": "#8e8acb",
+                        "tertiary": "#0d1711",
+                        "surface-container-highest": "#e5e2e1",
+                        "tertiary-fixed": "#d9e6da",
+                        "on-surface": "#1c1b1b",
+                        "inverse-primary": "#c5c0ff",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#ebe7e7",
+                        "surface-bright": "#fcf9f8",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0edec",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#616267",
+                        "secondary": "#5d5e63",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface": "#fcf9f8",
+                        "outline-variant": "#c8c5d1",
+                        "on-secondary-fixed": "#1a1c1f",
+                        "inverse-surface": "#313030",
+                        "primary-fixed": "#e3dfff",
+                        "secondary-fixed-dim": "#c6c6cb",
+                        "amber-soft": "#faeeda",
+                        "amber-deep": "#633806"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "container-max": "1200px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-sm": ["14px", { "lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+<!-- Navigation -->
+<nav class="w-full top-0 sticky bg-surface border-b border-outline-variant z-50">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-desktop h-20">
+<div class="flex items-center gap-4">
+<a aria-label="Back" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-variant transition-colors" href="portfolio.html">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</a>
+<a href="index.html" class="font-display-lg text-headline-md font-bold text-primary hover:opacity-80 transition-opacity">Arjun.</a>
+</div>
+<!-- Right-hand Navigation (Hire Me + Hover Hamburger Dropdown) -->
+<div class="flex items-center gap-4">
+    <!-- Hire Me Button -->
+    <a class="bg-primary-container text-on-primary font-label-sm text-label-sm px-6 py-3 rounded-full hover:opacity-90 transition-opacity active:scale-95 flex items-center justify-center" href="hire.html">
+        Hire Me
+    </a>
+    
+    <!-- Hover Hamburger Menu -->
+    <div class="relative group py-2">
+        <button class="text-primary p-2 hover:bg-surface-variant/50 rounded-full transition-colors flex items-center justify-center" aria-label="Navigation Menu">
+            <span class="material-symbols-outlined text-[28px] font-bold">menu</span>
+        </button>
+        <!-- Dropdown Menu -->
+        <div class="absolute right-0 top-full mt-2 w-48 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-lg opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 z-50">
+            <div class="py-2">
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="index.html">Home</a>
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="about.html">About</a>
+                <a class="block px-6 py-3 text-primary font-bold bg-surface-container font-body-md text-body-md transition-colors" href="portfolio.html">Portfolio</a>
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="services.html">Services</a>
+                <a class="block px-6 py-3 text-secondary hover:text-primary hover:bg-surface-container font-body-md text-body-md transition-colors" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Project Header Banner -->
+<section class="w-full bg-amber-soft py-20 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto text-center md:text-left">
+<h1 class="font-display-lg-mobile md:font-display-lg text-amber-deep mb-4">ShopEasy Web App</h1>
+<p class="font-body-lg text-body-lg text-amber-deep/80 max-w-3xl">Redesigning an e-commerce web platform to reduce drop-offs and increase conversions.</p>
+</div>
+</section>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 space-y-16">
+<!-- Info Chips -->
+<section class="flex flex-wrap gap-4 items-center border-b border-outline-variant pb-8">
+<div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full border border-outline-variant font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">adjust</span>
+<span>Role — UI/UX Designer</span>
+</div>
+<div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full border border-outline-variant font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">build</span>
+<span>Tools — Figma, Adobe XD</span>
+</div>
+<div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full border border-outline-variant font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">language</span>
+<span>Type — Web App</span>
+</div>
+<div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full border border-outline-variant font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Year — 2024</span>
+</div>
+</section>
+<!-- Overview -->
+<section class="border-b border-outline-variant pb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Overview</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-4xl">ShopEasy recognized a critical need for a UX overhaul to address significant cart abandonment rates and a disjointed shopping experience. The redesign focused on streamlining the checkout process, enhancing product discoverability, and establishing a clear, intuitive visual hierarchy to guide users effortlessly from browse to purchase.</p>
+</section>
+<!-- Problem Statement -->
+<section class="border-b border-outline-variant pb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Problem Statement</h2>
+<div class="bg-amber-soft p-8 rounded-xl border-l-4 border-amber-deep">
+<p class="font-body-lg text-body-lg text-amber-deep italic">"Users were abandoning carts at an alarming rate due to a confusing checkout flow, poor product discovery, and a cluttered homepage that lacked clear visual hierarchy."</p>
+</div>
+</section>
+<!-- Design Process -->
+<section class="border-b border-outline-variant pb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-10">Design Process</h2>
+<div class="relative">
+<!-- Dotted line background -->
+<div class="hidden md:block absolute top-8 left-0 w-full h-0.5 border-t-2 border-dotted border-outline-variant z-0"></div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative z-10">
+<!-- Step 1 -->
+<div class="flex flex-col items-center md:items-start text-center md:text-left bg-surface p-4 rounded-xl">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-md text-headline-md mb-4 shadow-sm border-4 border-surface">1</div>
+<h3 class="font-label-sm text-label-sm font-bold text-primary mb-2 uppercase tracking-wide">Research</h3>
+<p class="font-body-md text-body-md text-secondary text-sm">User interviews and competitive analysis to identify pain points.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center md:items-start text-center md:text-left bg-surface p-4 rounded-xl">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-md text-headline-md mb-4 shadow-sm border-4 border-surface">2</div>
+<h3 class="font-label-sm text-label-sm font-bold text-primary mb-2 uppercase tracking-wide">Wireframe</h3>
+<p class="font-body-md text-body-md text-secondary text-sm">Low-fidelity sketches establishing the new layout and flow.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center md:items-start text-center md:text-left bg-surface p-4 rounded-xl">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-md text-headline-md mb-4 shadow-sm border-4 border-surface">3</div>
+<h3 class="font-label-sm text-label-sm font-bold text-primary mb-2 uppercase tracking-wide">Prototype</h3>
+<p class="font-body-md text-body-md text-secondary text-sm">Interactive high-fidelity models for usability testing.</p>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center md:items-start text-center md:text-left bg-surface p-4 rounded-xl">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-md text-headline-md mb-4 shadow-sm border-4 border-surface">4</div>
+<h3 class="font-label-sm text-label-sm font-bold text-primary mb-2 uppercase tracking-wide">Test</h3>
+<p class="font-body-md text-body-md text-secondary text-sm">Iterative A/B testing and gathering user feedback.</p>
+</div>
+<!-- Step 5 -->
+<div class="flex flex-col items-center md:items-start text-center md:text-left bg-surface p-4 rounded-xl">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-md text-headline-md mb-4 shadow-sm border-4 border-surface">5</div>
+<h3 class="font-label-sm text-label-sm font-bold text-primary mb-2 uppercase tracking-wide">Deliver</h3>
+<p class="font-body-md text-body-md text-secondary text-sm">Final handoff to developers with comprehensive design specs.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Screens -->
+<section class="border-b border-outline-variant pb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Key Screens</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group relative overflow-hidden rounded-xl bg-amber-soft border border-outline-variant aspect-[4/3] flex flex-col">
+<div class="p-6 bg-surface border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-label-sm text-label-sm text-primary">Homepage Redesign</h3>
+</div>
+<div class="flex-grow w-full h-full bg-amber-soft relative p-8">
+<div class="w-full h-full bg-white rounded-t-xl border border-outline-variant shadow-[0_10px_30px_rgba(38,33,92,0.04)] overflow-hidden">
+<img alt="Wireframe sketches" class="w-full h-full object-cover opacity-60 mix-blend-multiply" data-alt="A clean, minimalist UI design mockup of an e-commerce homepage displayed on a modern desktop browser window. The layout features a large hero image area, a clean navigation bar, and a grid of product cards below. The style is highly professional, using expansive whitespace, light amber tones, and deep purple text accents. The overall aesthetic is sophisticated, modern, and focused on clear visual hierarchy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbIBncA8Tm9_ogY9NG219x9-v1G-TvMmRDK6UhMMjDbzWK_F3CT305xhVUhWfXRwlGIknzyEXrXknSbAhY1aiJbQ3DlU5ga8FnvUo62yEUHxv2yL0h7IvhRX1A-TOhE1dPPdCwpsSX6gNRDcauEvKT02vIm7plBvQUTefg2VNrDT5Rp7EThr9XtW-wjVokPNJKip4Gv4zqYuol96Va5DtPBHdzkucdrOa-z1EnzoqFgdthG3NbhXR1kdEUMezvPZ9U5c68VCO83A"/>
+</div>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-amber-soft border border-outline-variant aspect-[4/3] flex flex-col">
+<div class="p-6 bg-surface border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-label-sm text-label-sm text-primary">Product Listing Page</h3>
+</div>
+<div class="flex-grow w-full h-full bg-amber-soft relative p-8">
+<div class="w-full h-full bg-white rounded-t-xl border border-outline-variant shadow-[0_10px_30px_rgba(38,33,92,0.04)] overflow-hidden">
+<img alt="UI Design details" class="w-full h-full object-cover opacity-60 mix-blend-multiply" data-alt="A detailed, minimalist UI mockup of an e-commerce product listing page shown within a minimalist browser frame. The layout includes a subtle left sidebar for filtering options and a clean, spacious 3-column grid of product thumbnail cards. The design utilizes a strict light-mode aesthetic, crisp borders, and deep purple typography against a stark white and soft amber background. The mood is organized and conversion-focused." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoVaCnxjkIYM6KwdVhmwyeUk1oyhbP3vRb-uE-hG2kdFP3lH-S8QzCRb-LO1YtTzbwo62lb-KWSYY7WCP-C2iPTVbhhhrdEDx47tiXUwIT8yjVI5HGsmaIu397fPJCOTfgUhAWHguPdDBCTW1PEDHmAjRRa-X-Al-buIzcdAOY9wamzcvpnKfRZtAga8JIBKKXwIupeqHOk5aFl-lcjWnfxhHME_mqaEaeXtFre8jP0EnSngqJnA_os7CICickPPqkZtE6qdVYdg"/>
+</div>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-amber-soft border border-outline-variant aspect-[4/3] flex flex-col">
+<div class="p-6 bg-surface border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-label-sm text-label-sm text-primary">Product Detail Page</h3>
+</div>
+<div class="flex-grow w-full h-full bg-amber-soft relative p-8">
+<div class="w-full h-full bg-white rounded-t-xl border border-outline-variant shadow-[0_10px_30px_rgba(38,33,92,0.04)] overflow-hidden">
+<img alt="Code and design" class="w-full h-full object-cover opacity-60 mix-blend-multiply" data-alt="A premium UI design presentation of a product detail page layout. The screen features a large, dominant product image on the left, with clean, well-spaced typography for the title, price, and description on the right. A prominent deep purple 'Add to Cart' button is visible. The interface is framed by ample whitespace and subtle amber accents, reflecting a high-end, minimalist e-commerce experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS8kMNQZO5yrNeEfOhsXsqGDYdokrbQndfuZzwGtF5iJjSFoloKH8r6fRyHaIpkXANhK-WpwA4L7mIyZPNE4pnapIZzVF28radN3dGgMgc4VEFB7mL0DMPG0vYtg59wpzX20jJ5h1D_idBRM7XWIJA1lwj2v0pn7CceO7u8tcxkcpnfNkAe51iPzIJXVdvMZOwsIwgg15knSO9DUx7nhbf0pp7Vj9ZEVkMnDN1Wdb9VwcReZX39LRKL0_divN9M8c3bT_3kHFQMQ"/>
+</div>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-amber-soft border border-outline-variant aspect-[4/3] flex flex-col">
+<div class="p-6 bg-surface border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-label-sm text-label-sm text-primary">Checkout Flow</h3>
+</div>
+<div class="flex-grow w-full h-full bg-amber-soft relative p-8">
+<div class="w-full h-full bg-white rounded-t-xl border border-outline-variant shadow-[0_10px_30px_rgba(38,33,92,0.04)] overflow-hidden">
+<img alt="Mobile interface" class="w-full h-full object-cover opacity-60 mix-blend-multiply" data-alt="A clean, optimized e-commerce checkout flow UI design displayed on a digital canvas. The screen shows a streamlined form with clearly separated sections for shipping, payment, and order summary. The inputs feature crisp 1px borders. The design employs a stark white background with deep purple text and subtle amber highlights to guide the user's focus. The aesthetic is highly professional, secure, and intuitive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTIZImLabdxCkRgZ4gkbKf7xxJ3xd2zpihuwo-fRnZUpK8U6A3AJPUIZNhMXUJCVhbKZIth7EQGk4OwwDvzTToQmqxmuKF0KPFbqw0ytQeuN6HdrRLV2ewvh-76Aep0-D0La6yP1GosObv_yvVtB9j-zLj-jRncngBBrX6IN7E-Dw4L4-H_2DI_nUht1ymvhjvxUGojw8PGQousmC5IJb0NhpIesu2FuRKFlU0X1RChGMn0g9273P_bltLqqAKdq4KMv3n3nBoag"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Results & Outcome -->
+<section class="pb-8">
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Results &amp; Outcome</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-amber-soft rounded-xl p-8 border border-amber-deep/10 flex flex-col justify-center items-center text-center">
+<span class="font-display-lg-mobile text-display-lg-mobile text-amber-deep mb-2 font-bold">35%</span>
+<span class="font-label-sm text-label-sm text-amber-deep/80 uppercase tracking-wide">Reduction in Cart Abandonment</span>
+</div>
+<div class="bg-amber-soft rounded-xl p-8 border border-amber-deep/10 flex flex-col justify-center items-center text-center">
+<span class="font-display-lg-mobile text-display-lg-mobile text-amber-deep mb-2 font-bold">2.5x</span>
+<span class="font-label-sm text-label-sm text-amber-deep/80 uppercase tracking-wide">Increase in Conversions</span>
+</div>
+<div class="bg-amber-soft rounded-xl p-8 border border-amber-deep/10 flex flex-col justify-center items-center text-center">
+<span class="font-display-lg-mobile text-display-lg-mobile text-amber-deep mb-2 font-bold">4.7★</span>
+<span class="font-label-sm text-label-sm text-amber-deep/80 uppercase tracking-wide">User Satisfaction Score</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Project Navigation -->
+<div class="w-full bg-surface border-t border-outline-variant py-12">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6">
+<a class="group flex items-center gap-4 text-primary hover:opacity-80 transition-opacity" href="analytics_dashboard.html">
+<span class="material-symbols-outlined text-headline-md transition-transform group-hover:-translate-x-1">arrow_back</span>
+<div>
+<span class="block font-label-sm text-label-sm text-secondary mb-1">Previous Project</span>
+<span class="block font-headline-md text-headline-md">Analytics Dashboard</span>
+</div>
+</a>
+<a class="group flex items-center gap-4 text-primary hover:opacity-80 transition-opacity text-right" href="brandco_identity.html">
+<div>
+<span class="block font-label-sm text-label-sm text-secondary mb-1">Next Project</span>
+<span class="block font-headline-md text-headline-md">BrandCo Identity</span>
+</div>
+<span class="material-symbols-outlined text-headline-md transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bottom-0 border-t border-outline-variant bg-surface">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto px-margin-desktop py-gutter">
+<span class="font-display-lg text-headline-md font-bold text-primary mb-4 md:mb-0">Arjun.</span>
+<p class="font-body-md text-body-md text-secondary text-center md:text-left mb-4 md:mb-0">© 2024 Arjun. All rights reserved.</p>
+<div class="flex gap-6 font-body-md text-body-md">
+
+<a class="text-secondary hover:text-primary hover:underline transition-all duration-200" href="#">Behance</a>
+
+</div>
+</div>
+</footer>
+</body></html>
